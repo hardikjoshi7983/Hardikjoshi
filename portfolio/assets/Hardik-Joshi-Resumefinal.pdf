@@ -1,0 +1,486 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Length 9402
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 60 730.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F2 24 Tf 27 TL 163.68 0 Td (HARDIK JOSHI) Tj T* -163.68 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 718.2 cm
+q
+0 0 0 RG
+n 221.8605 1.3125 m 324.2895 1.3125 l S
+BT 1 0 0 1 0 2.5 Tm 167.7105 0 Td 12 TL /F2 9.5 Tf 0 0 0 rg (7983274806 | ) Tj (joshiharsh172@gmail.com) Tj T* -167.7105 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 706.2 cm
+q
+.482353 .176471 .607843 rg
+BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL 112.582 0 Td (github.com/hardikjoshi7983 | linkedin.com/in/hardik-joshi-44aa383a6) Tj T* -112.582 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 685.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 13 Tf 15 TL (Education) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 683.5 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 492 0 l S
+Q
+Q
+q
+1 0 0 1 72 657.6 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 9 12 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F3 9 Tf 10.9 TL (Bachelor of Computer Applications \(BCA\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 354.6 12 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9 Tf 10.9 TL 22.905 0 Td (August 2024 - June 2027) Tj T* -22.905 0 Td ET
+Q
+Q
+q
+1 0 0 1 9 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9 Tf 10.9 TL (Graphic Era Hill University) Tj T* ET
+Q
+Q
+BT 1 0 0 1 354.6 2 Tm  T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 60 636.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 13 Tf 15 TL (Projects) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 634.9 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 492 0 l S
+Q
+Q
+q
+1 0 0 1 60 619 cm
+q
+BT 1 0 0 1 9 1.9 Tm 10.9 TL /F3 9 Tf 0 0 0 rg (QuestionForge) Tj /F2 9 Tf ( | Python, FastAPI, GenAI, RAG, LangChain, FastEmbed, FAISS, Groq, MySQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 595.7 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Developed a GenAI-powered question paper generation system using Retrieval-Augmented Generation \(RAG\) to generate) Tj T* 9 0 Td (context-aware questions, model answers, and explanations from uploaded PDF study materials.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 573.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Built a document retrieval pipeline using PyMuPDF, FastEmbed, and FAISS, implementing text extraction, overlapping text) Tj T* 9 0 Td (chunking, vector embeddings, and semantic similarity search.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 552.1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Integrated Groq-hosted Large Language Models \(LLMs\) with retrieved document context to generate structured question papers) Tj T* 9 0 Td (across six mark categories \(1, 2, 3, 4, 5, and 10 marks\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 530.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Implemented batch-based LLM generation, response validation, and retry mechanisms to handle incomplete outputs and improve) Tj T* 9 0 Td (generation reliability.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 508.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td -0.064611 Tw (- Developed a FastAPI backend and integrated MySQL with SQLAlchemy to store generated question papers and metadata, with an) Tj T* 0 Tw 9 0 Td (interactive HTML, CSS, and JavaScript frontend supporting answer visualization and TXT downloads.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 492.6 cm
+q
+BT 1 0 0 1 9 1.9 Tm 10.9 TL /F3 9 Tf 0 0 0 rg (Skill-Path AI) Tj /F2 9 Tf ( | Python, Scikit-learn, Flask, Pandas, HTML, CSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 469.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Developed a machine learning-based web application to assess student's skill proficiency and identify skill gaps for their target) Tj T* 9 0 Td (careers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 447.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Integrated 24 career roles across 8 domains, including AI/ML, Data Analytics, Web Development, Cloud Computing,) Tj T* 9 0 Td (Cybersecurity, and Database.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 436.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 1.9 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Implemented and compared Logistic Regression and Random Forest models using accuracy to select the best-performing model.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 425.7 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 1.9 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Designed a career readiness scoring system to evaluate skill levels and classify users into readiness categories.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 414.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 1.9 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Built a skill gap analysis module that compares current proficiency with target skill requirements and estimates learning hours.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 403.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 1.9 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Generated personalized learning roadmaps by prioritizing skills according to gap severity.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 393 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 1.9 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Integrated curated YouTube channels and learning resources to support skill development and career preparation.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 371.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Developed a responsive web interface using HTML, CSS, Flask, and Jinja2, featuring interactive pie charts, progress bars, and) Tj T* 9 0 Td (skill breakdowns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 355.3 cm
+q
+BT 1 0 0 1 9 1.9 Tm 10.9 TL /F3 9 Tf 0 0 0 rg (VitalScan) Tj /F2 9 Tf ( | Python, FastAPI, TensorFlow, Keras, Hugging Face Transformers, Scikit-learn, HTML, CSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 332 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Developed a FastAPI health analytics web application that takes health indicators \(age, BMI, glucose, blood pressure, cholesterol,) Tj T* 9 0 Td (insulin, heart rate, sleep\) and a free-text symptom description to produce educational scores across eight health patterns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 299.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 23.7 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Built a multimodal deep learning model in TensorFlow/Keras that fuses an ANN branch for scaled numeric features) Tj T* 9 0 Td (\(StandardScaler\) with a frozen BioBERT transformer branch \(Hugging Face\) for symptom text, using a sigmoid output for) Tj T* (prediction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 277.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Created a reproducible training pipeline that tokenizes text, scales features, trains on a synthetic demonstration dataset, and saves) Tj T* 9 0 Td (the model and scaler artifacts for inference.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 255.7 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Generated a results dashboard with ranked pattern scores, per-pattern symptoms, next steps and urgent-care guidance,) Tj T* 9 0 Td (age/BMI/glucose impact values, and CSS bar charts comparing health indicators.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 233.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Implemented downloadable PDF clinical snapshot reports using ReportLab, with per-session report caching and an) Tj T* 9 0 Td (experimental-model medical disclaimer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 212.1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 26 12.8 Tm /F2 9 Tf 10.9 TL -9 0 Td (- Developed a responsive HTML, CSS, and Jinja2 frontend and a separate FastAPI service with Pydantic validation and CORS;) Tj T* 9 0 Td (designed a MySQL schema for assessment audit logging.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 191.1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 13 Tf 15 TL (Technical Skills) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 189.4 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 492 0 l S
+Q
+Q
+q
+1 0 0 1 60 175.5 cm
+q
+BT 1 0 0 1 9 1.9 Tm 10.9 TL /F3 9 Tf 0 0 0 rg (Languages:) Tj /F2 9 Tf ( Python, Java) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 164.6 cm
+q
+BT 1 0 0 1 9 1.9 Tm 10.9 TL /F3 9 Tf 0 0 0 rg (ML/DL:) Tj /F2 9 Tf ( Scikit-learn, Numpy, Pandas, Matplotlib, TensorFlow, Keras, Transformers, ANN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 153.7 cm
+q
+BT 1 0 0 1 9 1.9 Tm 10.9 TL /F3 9 Tf 0 0 0 rg (GenAI:) Tj /F2 9 Tf ( LangChain, RAG) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 142.8 cm
+q
+BT 1 0 0 1 9 1.9 Tm 10.9 TL /F3 9 Tf 0 0 0 rg (Backend & Database:) Tj /F2 9 Tf ( FastAPI, Flask, MySQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 131.9 cm
+q
+BT 1 0 0 1 9 1.9 Tm 10.9 TL /F3 9 Tf 0 0 0 rg (Frontend:) Tj /F2 9 Tf ( HTML, CSS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 110.9 cm
+q
+BT 1 0 0 1 0 2 Tm 15 TL /F3 13 Tf 0 0 0 rg (Courses & Certifications) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 109.2 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 492 0 l S
+Q
+Q
+q
+1 0 0 1 60 95.3 cm
+q
+BT 1 0 0 1 26 1.9 Tm -9 0 Td 10.9 TL /F2 9 Tf 0 0 0 rg (- ) Tj /F3 9 Tf (Deep Learning) Tj /F2 9 Tf ( - NPTEL \(IIT Ropar\) \(2025\).) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 84.4 cm
+q
+BT 1 0 0 1 26 1.9 Tm -9 0 Td 10.9 TL /F2 9 Tf 0 0 0 rg (- ) Tj /F3 9 Tf (Mental Health and Wellbeing) Tj /F2 9 Tf ( - NPTEL \(2025\)) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 60 63.4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 13 Tf 15 TL (Relevant Coursework) Tj T* ET
+Q
+Q
+q
+1 0 0 1 60 61.7 cm
+q
+.7 w
+1 J
+0 0 0 RG
+n 0 0 m 492 0 l S
+Q
+Q
+q
+1 0 0 1 61.2 36.9 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 10.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9 Tf 10.9 TL (- Data Structures and Algorithms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 162.4 10.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9 Tf 10.9 TL (- Database Management Systems) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320.8 10.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9 Tf 10.9 TL (- Foundations of Artificial Intelligence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 4 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9 Tf 10.9 TL (- Data Mining) Tj T* ET
+Q
+Q
+q
+1 0 0 1 162.4 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9 Tf 10.9 TL (- Probability and Statistics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320.8 0 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.9 Tm /F2 9 Tf 10.9 TL (- Operating System) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+ 
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Times-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Author (Hardik Joshi)
+/CreationDate (D\07220261220165333\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261220165333\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Hardik Joshi \055 Resume)
+/Trapped /False
+>>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000331 00000 n 
+0000009785 00000 n 
+0000009836 00000 n 
+0000009943 00000 n 
+0000010052 00000 n 
+0000010160 00000 n 
+trailer
+<<
+/Size 10
+/Root 1 0 R
+/Info 9 0 R
+/ID [ <ffbb082cd54297aba187394c45f2b53c> <ffbb082cd54297aba187394c45f2b53c> ]
+>>
+startxref
+10486
+%%EOF
